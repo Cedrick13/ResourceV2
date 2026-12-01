@@ -36,5 +36,10 @@ return [
         'name' => 'Movies',
         'slug' => 'movies',
         'icon' => 'fa-solid fa-film'
+    ],
+    [
+        'name' => 'AI',
+        'slug' => 'ai',
+        'icon' => 'fa-solid fa-robot'
     ]
 ];
