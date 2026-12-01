@@ -948,8 +948,8 @@
     {
         "id": 87,
         "title": "Humanize AI Text",
-        "category": "tools",
-        "category_name": "Tools",
+        "category": "ai-tools",
+        "category_name": "AI Tools",
         "description": "An AI content humanizer and text-rewriting platform designed to transform machine-generated drafts from tools like ChatGPT or Claude into natural, readable, human-sounding writing.",
         "image": "assets/images/thumbnails/Humanize AI Text.png",
         "url": "https://humanizeaitext.ai/",
