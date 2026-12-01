@@ -955,5 +955,38 @@
         "url": "https://humanizeaitext.ai/",
         "date": "2026-11-27",
         "favorites": 0
+    },
+    {
+        "id": 88,
+        "title": "Keywords Everywhere",
+        "category": "tools",
+        "category_name": "Tools",
+        "description": "A browser extension and SEO research toolkit that displays search volume, cost-per-click (CPC), competition data, and AI prompt templates directly inside search engines and platforms like Google, YouTube, and ChatGPT.",
+        "image": "assets/images/thumbnails/Keywords Everywhere.png",
+        "url": "https://keywordseverywhere.com/",
+        "date": "2026-12-01",
+        "favorites": 0
+    },
+    {
+        "id": 89,
+        "title": "DeepSeek",
+        "category": "ai",
+        "category_name": "AI",
+        "description": "An advanced AI platform and large language model provider specializing in high-performance reasoning, coding assistance, long-context handling, and cost-efficient developer APIs.",
+        "image": "assets/images/thumbnails/DeepSeek.png",
+        "url": "https://www.deepseek.com/en/",
+        "date": "2026-12-01",
+        "favorites": 0
+    },
+    {
+        "id": 90,
+        "title": "BLACKBOX AI",
+        "category": "ai",
+        "category_name": "AI",
+        "description": "An advanced AI-powered coding assistant and secure GPU cloud infrastructure platform offering real-time code generation, developer workflows, training environments, and encrypted end-to-end inference.",
+        "image": "assets/images/thumbnails/BLACKBOX AI.png",
+        "url": "https://www.blackbox.ai/",
+        "date": "2026-12-01",
+        "favorites": 0
     }
 ]
