@@ -48,6 +48,7 @@
             <span>🔧 Tools</span>
             <span>📦 Assets</span>
             <span>🎞️ Movies</span>
+            <span>🤖 AI</span>
         </div>
     </div>
 
