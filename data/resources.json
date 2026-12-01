@@ -988,5 +988,38 @@
         "url": "https://www.blackbox.ai/",
         "date": "2026-12-01",
         "favorites": 0
+    },
+    {
+        "id": 91,
+        "title": "Phind AI",
+        "category": "ai",
+        "category_name": "AI",
+        "description": "An AI-powered search engine and chat assistant built specifically for developers, providing real-time coding answers, debugging support, and documentation searches across multiple programming languages.",
+        "image": "assets/images/thumbnails/Phind AI.png",
+        "url": "https://phindai.org/",
+        "date": "2026-12-01",
+        "favorites": 0
+    },
+    {
+        "id": 92,
+        "title": "Readdy",
+        "category": "ai",
+        "category_name": "AI",
+        "description": "An AI-powered website builder and design platform that turns natural text prompts, reference URLs, or design mockups into fully functional, responsive, and production-ready websites with integrated backends.",
+        "image": "assets/images/thumbnails/Readdy.png",
+        "url": "https://readdy.ai/",
+        "date": "2026-12-01",
+        "favorites": 0
+    },
+    {
+        "id": 93,
+        "title": "Google Gemini",
+        "category": "ai",
+        "category_name": "AI",
+        "description": "Google's multimodal generative AI assistant designed to help users reason, code, plan, analyze text and images, and integrate with various Google workspace services.",
+        "image": "assets/images/thumbnails/Google Gemini.png",
+        "url": "https://gemini.google.com/",
+        "date": "2026-12-01",
+        "favorites": 0
     }
 ]
