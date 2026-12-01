@@ -1021,5 +1021,38 @@
         "url": "https://gemini.google.com/",
         "date": "2026-12-01",
         "favorites": 0
+    },
+    {
+        "id": 94,
+        "title": "ChatGPT",
+        "category": "ai",
+        "category_name": "AI",
+        "description": "OpenAI's industry-leading conversational AI platform and assistant powered by advanced language models, designed to support natural dialogue, coding, brainstorming, text generation, and multi-step reasoning.",
+        "image": "assets/images/thumbnails/ChatGPT.png",
+        "url": "https://chatgpt.com/",
+        "date": "2026-12-01",
+        "favorites": 0
+    },
+    {
+        "id": 95,
+        "title": "QuillBot",
+        "category": "ai",
+        "category_name": "AI",
+        "description": "An AI-powered writing assistant and paraphrasing platform featuring advanced sentence rewriters, grammar checking, summarization utilities, plagiarism detection, an AI content humanizer, and citation generators.",
+        "image": "assets/images/thumbnails/QuillBot.png",
+        "url": "https://quillbot.com/",
+        "date": "2026-12-01",
+        "favorites": 0
+    },
+    {
+        "id": 96,
+        "title": "Dribbble",
+        "category": "design-systems",
+        "category_name": "Design Systems",
+        "description": "A leading design discovery platform and portfolio community where digital designers, UI/UX creators, illustrators, and animators showcase their creative work, find inspiration, and connect with clients.",
+        "image": "assets/images/thumbnails/Dribbble.png",
+        "url": "https://dribbble.com/",
+        "date": "2026-12-01",
+        "favorites": 0
     }
 ]
