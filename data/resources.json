@@ -1098,5 +1098,38 @@
         "url": "https://www.heroku.com/",
         "date": "2026-12-01",
         "favorites": 0
+    },
+    {
+        "id": 101,
+        "title": "HostCrafter",
+        "category": "hosting",
+        "category_name": "Hosting",
+        "description": "A specialized managed WordPress hosting platform featuring NVMe storage, custom server-level caching, a built-in CDN, automated nightly backups, and developer tools tailored for WordPress and WooCommerce sites.",
+        "image": "assets/images/thumbnails/HostCrafter.png",
+        "url": "https://hostcrafter.com/",
+        "date": "2026-12-01",
+        "favorites": 0
+    },
+    {
+        "id": 102,
+        "title": "Hostman",
+        "category": "hosting",
+        "category_name": "Hosting",
+        "description": "A European cloud infrastructure and application platform providing managed cloud servers, bare metal instances, AI agents, S3 object storage, and automated web deployments with 24/7 support.",
+        "image": "assets/images/thumbnails/Hostman.png",
+        "url": "https://hostman.com/",
+        "date": "2026-12-01",
+        "favorites": 0
+    },
+    {
+        "id": 103,
+        "title": "Seenode",
+        "category": "hosting",
+        "category_name": "Hosting",
+        "description": "A developer-focused cloud platform and Platform-as-a-Service (PaaS) that enables instant Git repository deployments, managed databases, static site hosting, and AI agent integration via MCP servers.",
+        "image": "assets/images/thumbnails/Seenode.png",
+        "url": "https://seenode.com/",
+        "date": "2026-12-01",
+        "favorites": 0
     }
 ]
