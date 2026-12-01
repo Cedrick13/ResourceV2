@@ -1131,5 +1131,16 @@
         "url": "https://seenode.com/",
         "date": "2026-12-01",
         "favorites": 0
+    },
+    {
+        "id": 104,
+        "title": "Staclo.host",
+        "category": "hosting",
+        "category_name": "Hosting",
+        "description": "A lightweight cloud hosting platform built for static websites, single-page applications (SPAs), frontends (React, Vue, Svelte), and PDFs, featuring drag-and-drop deployments, automatic SSL, custom domains, and GitHub action integrations.",
+        "image": "assets/images/thumbnails/Staclo.host.png",
+        "url": "https://staclo.host/",
+        "date": "2026-12-01",
+        "favorites": 0
     }
 ]
