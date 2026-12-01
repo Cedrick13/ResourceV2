@@ -1065,5 +1065,38 @@
         "url": "https://codebeautify.org/",
         "date": "2026-12-01",
         "favorites": 0
+    },
+    {
+        "id": 98,
+        "title": "Vercel",
+        "category": "hosting",
+        "category_name": "Hosting",
+        "description": "A cloud platform and frontend deployment service optimized for modern web frameworks, offering instant Git deployments, global edge networks, serverless functions, and automatic HTTPS.",
+        "image": "assets/images/thumbnails/Vercel.png",
+        "url": "https://vercel.com/",
+        "date": "2026-12-01",
+        "favorites": 0
+    },
+    {
+        "id": 99,
+        "title": "Cloudflare",
+        "category": "hosting",
+        "category_name": "Hosting",
+        "description": "A global cloud platform and edge network provider offering content delivery network (CDN) services, DDoS protection, Web Application Firewall (WAF), managed DNS, SSL/TLS encryption, and serverless developer tools.",
+        "image": "assets/images/thumbnails/Cloudflare.png",
+        "url": "https://www.cloudflare.com/",
+        "date": "2026-12-01",
+        "favorites": 0
+    },
+    {
+        "id": 100,
+        "title": "Heroku",
+        "category": "hosting",
+        "category_name": "Hosting",
+        "description": "A fully managed cloud application platform (PaaS) that enables developers to build, run, and scale modern web apps and AI services without managing underlying infrastructure.",
+        "image": "assets/images/thumbnails/Heroku.png",
+        "url": "https://www.heroku.com/",
+        "date": "2026-12-01",
+        "favorites": 0
     }
 ]
