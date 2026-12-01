@@ -1054,5 +1054,16 @@
         "url": "https://dribbble.com/",
         "date": "2026-12-01",
         "favorites": 0
+    },
+    {
+        "id": 97,
+        "title": "CodeBeautify",
+        "category": "code-snippets",
+        "category_name": "Code Snippets",
+        "description": "An extensive online collection of developer utilities, code formatters, beautifiers, validators, and data converters supporting JSON, XML, HTML, CSS, SQL, JavaScript, and various data formats.",
+        "image": "assets/images/thumbnails/CodeBeautify.png",
+        "url": "https://codebeautify.org/",
+        "date": "2026-12-01",
+        "favorites": 0
     }
 ]
