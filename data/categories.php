@@ -41,5 +41,10 @@ return [
         'name' => 'AI',
         'slug' => 'ai',
         'icon' => 'fa-solid fa-robot'
+    ],
+    [
+        'name' => 'Hosting',
+        'slug' => 'hosting',
+        'icon' => 'fa-solid fa-server'
     ]
 ];
