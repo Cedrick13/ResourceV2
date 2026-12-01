@@ -717,8 +717,8 @@
     {
         "id": 66,
         "title": "AI Text Humanizer",
-        "category": "tools",
-        "category_name": "Tools",
+        "category": "ai",
+        "category_name": "AI",
         "description": "An online paraphrasing tool designed to rewrite machine-generated text into natural, human-like language to improve readability and bypass AI detectors.",
         "image": "assets/images/thumbnails/AI Text Humanizer.png",
         "url": "https://ai-text-humanizer.com/",
@@ -728,8 +728,8 @@
     {
         "id": 67,
         "title": "AI Website Prompt Generator",
-        "category": "tools",
-        "category_name": "Tools",
+        "category": "ai",
+        "category_name": "AI",
         "description": "A suite of mobile-first tools and templates designed to help creators clone layouts, restyle pages, rebrand sites, and generate production-ready prompts for AI website builders.",
         "image": "assets/images/thumbnails/AI Website Prompt Generator.png",
         "url": "https://aiwebsitepromptgenerator.com/",
@@ -937,8 +937,8 @@
     {
         "id": 86,
         "title": "AIGrammarChecker",
-        "category": "tools",
-        "category_name": "Tools",
+        "category": "ai",
+        "category_name": "AI",
         "description": "An AI-powered grammar and spell-checking utility that instantly detects writing errors, punctuation misuse, and structural issues while offering contextual improvements and multilingual explanations.",
         "image": "assets/images/thumbnails/AIGrammarChecker.png",
         "url": "https://aigrammarchecker.io/",
