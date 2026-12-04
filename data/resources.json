@@ -1175,5 +1175,38 @@
         "url": "https://www.vibestack.io/",
         "date": "2026-12-04",
         "favorites": 0
+    },
+    {
+        "id": 108,
+        "title": "DevHints",
+        "category": "tools",
+        "category_name": "Tools",
+        "description": "A comprehensive, open-source collection of fast, concise, and searchable developer cheat sheets for languages, frameworks, and tools like Git, Docker, Bash, and JavaScript.",
+        "image": "assets/images/thumbnails/DevHints.png",
+        "url": "https://devhints.io/",
+        "date": "2026-12-04",
+        "favorites": 0
+    },
+    {
+        "id": 109,
+        "title": "Bootstrap 5 CheatSheet",
+        "category": "tools",
+        "category_name": "Tools",
+        "description": "An interactive reference list of Bootstrap 5 classes, variables, and mixins featuring live code snippets, preview panels, and upgrade comparison tools from Bootstrap 4.",
+        "image": "assets/images/thumbnails/Bootstrap 5 CheatSheet.png",
+        "url": "https://bootstrap-cheatsheet.themeselection.com/",
+        "date": "2026-12-04",
+        "favorites": 0
+    },
+    {
+        "id": 110,
+        "title": "Motomarks",
+        "category": "tools",
+        "category_name": "Tools",
+        "description": "A production-ready developer API and image CDN delivering structured car manufacturer brand logos, emblems, color palettes, and wordmarks for automotive applications and design systems.",
+        "image": "assets/images/thumbnails/Motomarks.png",
+        "url": "https://motomarks.io/",
+        "date": "2026-12-04",
+        "favorites": 0
     }
 ]
