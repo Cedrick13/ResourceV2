@@ -1142,5 +1142,38 @@
         "url": "https://staclo.host/",
         "date": "2026-12-01",
         "favorites": 0
+    },
+    {
+        "id": 105,
+        "title": "Corbado",
+        "category": "tools",
+        "category_name": "Tools",
+        "description": "A passkey intelligence and authentication observability platform that helps enterprise teams monitor login funnels, troubleshoot errors, and scale passkeys alongside existing identity providers.",
+        "image": "assets/images/thumbnails/Corbado.png",
+        "url": "https://www.corbado.com/",
+        "date": "2026-12-04",
+        "favorites": 0
+    },
+    {
+        "id": 106,
+        "title": "Zenlogin",
+        "category": "tools",
+        "category_name": "Tools",
+        "description": "A lightweight API-driven service that enables developers to integrate automated suspicious login detection and device-change alerts into applications within minutes.",
+        "image": "assets/images/thumbnails/Zenlogin.png",
+        "url": "https://zenlogin.co/",
+        "date": "2026-12-04",
+        "favorites": 0
+    },
+    {
+        "id": 107,
+        "title": "VibeStack",
+        "category": "tools",
+        "category_name": "Tools",
+        "description": "A curated discovery platform and productivity workspace for builders, showcasing high-quality artificial intelligence, design, and development tools organized by workflow category.",
+        "image": "assets/images/thumbnails/VibeStack.png",
+        "url": "https://www.vibestack.io/",
+        "date": "2026-12-04",
+        "favorites": 0
     }
 ]
